@@ -215,7 +215,6 @@ public class PCB {
                     gcode.queue("G1 Z" + zu + "; Z clearance height");
                     gcode.queue("G1 F" + xyf + "; XY feedrate");
             } catch (Exception e) {
-                    // TODO Auto-generated catch block
                     Logger.getLogger(PCB.class.getName()).log(Level.SEVERE, null, e);
             }
     }
@@ -230,7 +229,6 @@ public class PCB {
                     gcode.queue("G1 Z" + zd + "; Z drawing height");
                     gcode.queue("G1 F" + xyf + "; XY feedrate");
             } catch (Exception e) {
-                    // TODO Auto-generated catch block
                     Logger.getLogger(PCB.class.getName()).log(Level.SEVERE, null, e);
             }
     }
@@ -259,7 +257,6 @@ public class PCB {
                     raisePen();
             } catch (Exception e) 
             {
-                    // TODO Auto-generated catch block
                     Logger.getLogger(PCB.class.getName()).log(Level.SEVERE, null, e);
             }
     }
@@ -271,7 +268,6 @@ public class PCB {
 			gcode.queue("M0 ; stop RepRap");
 		} catch (Exception e) 
 		{
-			// TODO Auto-generated catch block
 			Logger.getLogger(PCB.class.getName()).log(Level.SEVERE, null, e);
 		}
 	}
@@ -367,7 +363,6 @@ public class PCB {
 				}
 			}
 		} catch (IOException e) {
-			// TODO Auto-generated catch block
 			Logger.getLogger(PCB.class.getName()).log(Level.SEVERE, null, e);
 		}
 	}

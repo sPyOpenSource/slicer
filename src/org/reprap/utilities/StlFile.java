@@ -71,7 +71,6 @@ import org.reprap.geometry.polyhedra.AllSTLsToBuild.LineSegment;
  *     
  *    private SceneBase makeScene()
  */
-
 public class StlFile
 {
     private static double zTrans = -500;
@@ -110,8 +109,8 @@ public class StlFile
     
     Map<Integer, ArrayList<LineSegment>> edges = new HashMap<>();
         
-  public static void main(String[] args)
-  {
+    public static void main(String[] args)
+    {
         StlFile file = new StlFile();
         String filename = "/Users/xuyi/Pictures/3D/edf/files/edf120.stl";
         try {
@@ -126,16 +125,16 @@ public class StlFile
         } catch (FileNotFoundException ex) {
             Logger.getLogger(StlFile.class.getName()).log(Level.SEVERE, null, ex);
         }
-  }
+    }
 
-  /**
-   * Method that reads the EOL
-   * Needed for verifying that the file has a correct format
-   *
-   * @param parser The file parser. An instance of StlFileParser.
-   */
-  private void readEOL(StlFileParser parser)
-  {
+    /**
+     * Method that reads the EOL
+     * Needed for verifying that the file has a correct format
+     *
+     * @param parser The file parser. An instance of StlFileParser.
+     */
+    private void readEOL(StlFileParser parser)
+    {
 	do {
             try {
                 parser.nextToken();
@@ -143,7 +142,7 @@ public class StlFile
                 System.err.println("IO Error on line " + parser.lineno() + ": " + e.getMessage());
             }
 	} while (parser.ttype != StlFileParser.TT_EOL);
-  }
+    }
 
   /**
    * Method that reads the word "solid" and stores the object name.
@@ -1040,5 +1039,4 @@ public class StlFile
   {
     this.objectName = name;
   }
-
 } // End of package stl_loader
