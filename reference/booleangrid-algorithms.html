@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BooleanGrid 算法参考</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    body { max-width: 900px; }
+    .complexity-critical { color: #d32f2f; font-weight: bold; }
+    .complexity-high { color: #f57c00; font-weight: bold; }
+    .complexity-medium { color: #fbc02d; font-weight: bold; }
+    .complexity-low { color: #388e3c; }
+    .algo-card { border: 1px solid #ddd; padding: 1rem; margin: 0.5rem 0; border-radius: 4px; }
+    .algo-card h3 { margin-top: 0; }
+    .glossary dt { font-weight: bold; margin-top: 1rem; font-family: var(--font-sans); }
+    .glossary dd { margin-left: 1rem; margin-bottom: 0.5rem; }
+  </style>
+</head>
+<body>
+
+<h1>BooleanGrid 算法参考</h1>
+<p class="subtitle">速查表：所有 BooleanGrid 方法及其复杂度分析</p>
+
+<div class="sidebar">
+  <h3>打印技巧</h3>
+  <p>这份参考文档设计为适合单页 A4 纸打印。使用浏览器的"打印"功能或 Ctrl+P。</p>
+</div>
+
+<h2>方法速查表</h2>
+
+<table>
+  <tr>
+    <th>方法</th>
+    <th>输入</th>
+    <th>输出</th>
+    <th>时间复杂度</th>
+    <th>说明</th>
+  </tr>
+  <tr>
+    <td><code>union(d, e)</code></td>
+    <td>2 个 BooleanGrid</td>
+    <td>BooleanGrid</td>
+    <td class="complexity-medium">O(n)</td>
+    <td>BitSet OR 运算</td>
+  </tr>
+  <tr>
+    <td><code>intersection(d, e)</code></td>
+    <td>2 个 BooleanGrid</td>
+    <td>BooleanGrid</td>
+    <td class="complexity-medium">O(n)</td>
+    <td>BitSet AND 运算</td>
+  </tr>
+  <tr>
+    <td><code>difference(d, e)</code></td>
+    <td>2 个 BooleanGrid</td>
+    <td>BooleanGrid</td>
+    <td class="complexity-medium">O(n)</td>
+    <td>AND + AND_NOT</td>
+  </tr>
+  <tr>
+    <td><code>complement()</code></td>
+    <td>无</td>
+    <td>BooleanGrid</td>
+    <td class="complexity-medium">O(n)</td>
+    <td>BitSet FLIP</td>
+  </tr>
+  <tr>
+    <td><code>offset(dist)</code></td>
+    <td>double (距离)</td>
+    <td>BooleanGrid</td>
+    <td class="complexity-critical">O(n × p)</td>
+    <td>膨胀/收缩，其中 p 是轮廓周长</td>
+  </tr>
+  <tr>
+    <td><code>hatch(dir, width, a)</code></td>
+    <td>方向，间距</td>
+    <td>PolygonList</td>
+    <td class="complexity-critical">O(n × m)</td>
+    <td>填充路径生成</td>
+  </tr>
+  <tr>
+    <td><code>iAllPerimiters()</code></td>
+    <td>无</td>
+    <td>iPolygonList</td>
+    <td class="complexity-high">O(n × 周长)</td>
+    <td>轮廓追踪</td>
+  </tr>
+  <tr>
+    <td><code>rayTrace(s, d)</code></td>
+    <td>起始点，方向</td>
+    <td>实心段列表</td>
+    <td class="complexity-high">O(n)</td>
+    <td>光线与位图求交</td>
+  </tr>
+  <tr>
+    <td><code>deWhisker()</code></td>
+    <td>无</td>
+    <td>void</td>
+    <td class="complexity-high">O(n)</td>
+    <td>去除孤立像素</td>
+  </tr>
+  <tr>
+    <td><code>lines(shrunk, dist)</code></td>
+    <td>2 个 BooleanGrid</td>
+    <td>BooleanGrid</td>
+    <td class="complexity-medium">O(n)</td>
+    <td>提取细线</td>
+  </tr>
+</table>
+
+<h2>复杂度颜色标记</h2>
+
+<ul>
+  <li><span class="complexity-critical">红色 = 严重瓶颈</span> — 针对这些操作进行优化将带来最大收益</li>
+  <li><span class="complexity-high">橙色 = 热点</span> — 值得关注，能带来不错的收益</li>
+  <li><span class="complexity-medium">黄色 = 中等</span> — 在有约束时优化</li>
+  <li><span class="complexity-low">绿色 = 低影响</span> — 除非存在问题，否则无需关注</li>
+</ul>
+
+<h2>性能模型</h2>
+
+<h3>n（像素数）的计算</h3>
+<div class="code-block">
+<pre>n = width × height × bits_per_pixel
+bits_per_pixel = 1（BitSet 中每位 1 像素）
+
+对于 200×200mm 打印床，0.1mm 分辨率：
+n = (200/0.1) × (200/0.1) × 1 = 4,000,000 位 = 500 KB</pre>
+</div>
+
+<h3>关键数据流</h3>
+
+<div class="code-block">
+<pre>STL 模型
+  → 切片为 CSG2D 形状
+    → 栅格化为 BooleanGrid（创建初始位图）
+      → 偏移 + 布尔运算（构建内/外轮廓）
+        → 生成填充（hatch + 蛇形路径连接）
+          → 转换回 PolygonList（用于 GCode）</pre>
+</div>
+
+<h2>优化备忘单</h2>
+
+<div class="algo-card">
+  <h3>✅ 低投入 / 高回报</h3>
+  <ol>
+    <li><strong>区域兴趣 (ROI)</strong> — 只处理包含几何数据的子矩形，而非整个包围盒</li>
+    <li><strong>对象池</strong> — 复用 iPoint 和 Point2D 对象，减少 GC</li>
+    <li><strong>按需计算</strong> — 仅在结果实际被使用时才执行操作（真正的惰性求值）</li>
+  </ol>
+</div>
+
+<div class="algo-card">
+  <h3>✅ 中等投入 / 良好回报</h3>
+  <ol>
+    <li><strong>稀疏表示</strong> — 对于大面积的空区域，使用游程编码 (RLE) 而非平面 BitSet</li>
+    <li><strong>并行层处理</strong> — 使用 ForkJoinPool 独立处理各层</li>
+    <li><strong>轮廓缓存</strong> — 若不改变偏移距离，则缓存偏移结果</li>
+  </ol>
+</div>
+
+<div class="algo-card">
+  <h3>🔄 高投入 / 高回报</h3>
+  <ol>
+    <li><strong>空间分区</strong> — 四叉树或网格桶，用于跳过空区域</li>
+    <li><strong>GPU 加速</strong> — 使用纹理贴图将布尔运算卸载到 GPU</li>
+    <li><strong>流式处理</strong> — 使用生产者-消费者队列以流水线方式处理各层</li>
+  </ol>
+</div>
+
+<h2>常见陷阱</h2>
+
+<ol>
+  <li><strong>"惰性求值"是误导性的</strong> — 大多数方法在调用时就进行计算，而非推迟</li>
+  <li><strong>new 操作很频繁</strong> — 每条光线、每个偏移步骤、每个布尔运算都会分配新的对象</li>
+  <li><strong>BitSet 需要连续内存</strong> — 大型位图会导致堆碎片化</li>
+  <li><strong>克隆是深度复制</strong> — <code>new BooleanGrid(this)</code> 复制整个 BitSet，这在引用传递就已足够时会非常昂贵</li>
+</ol>
+
+<h2>术语表</h2>
+
+<dl class="glossary">
+  <dt>BitSet</dt>
+  <dd>Java 的紧凑位数组实现。内部使用 <code>long[]</code> 存储，每位对应一个布尔值。</dd>
+
+  <dt>布尔运算</dt>
+  <dd>集合运算：并集 (OR)、交集 (AND)、差集 (AND_NOT)、补集 (FLIP)。</dd>
+
+  <dt>偏移 (Offset)</dt>
+  <dd>沿法线方向将轮廓向外（膨胀）或向内（收缩）移动指定距离。用于补偿材料的挤压宽度。</dd>
+
+  <dt>填充 (Hatch)</dt>
+  <dd>用于填充零件内部区域的平行线段模式。常见的填充图案包括线条、网格和蜂窝。</dd>
+
+  <dt>蛇形路径 (Snake)</dt>
+  <dd>一种路径连接策略，将平行的填充线段首尾相连，形成一条连续的、之字形的路径。</dd>
+
+  <dt>CSG</dt>
+  <dd>构造性实体几何（Constructive Solid Geometry）。通过布尔运算组合简单形状来创建复杂形状。</dd>
+
+  <dt>去毛刺 (deWhisker)</dt>
+  <dd>从位图中移除落在实体区域外的孤立像素（由于采样噪声而产生像"胡须"一样的伪影）。</dd>
+
+  <dt>iPoint / iRectangle / iPolygon</dt>
+  <dd>BooleanGrid 的内部辅助类，以整数网格坐标工作，以避免浮点精度问题。</dd>
+</dl>
+
+<footer>
+  <p>BooleanGrid 算法参考 • 2026-06-29</p>
+</footer>
+</body>
+</html>
