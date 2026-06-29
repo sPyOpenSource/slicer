@@ -1,0 +1,3605 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "Slicer",
+    "languages": [
+      "java"
+    ],
+    "frameworks": [
+      "Swing",
+      "Java 3D"
+    ],
+    "description": "RepRapPro's multi-colour/multi-material slicer code - a fork of the RepRap Java Host Software for 3D printing",
+    "analyzedAt": "2026-06-29T03:25:52.367926Z",
+    "gitCommitHash": "3e6106a2018a97cff4932a7b85bf8bd2bc0cab37"
+  },
+  "nodes": [
+    {
+      "id": "file:src/org/reprap/Attributes.java",
+      "type": "file",
+      "name": "Attributes",
+      "filePath": "src/org/reprap/Attributes.java",
+      "summary": "Java file: Attributes in package org.reprap.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap"
+    },
+    {
+      "id": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "class",
+      "name": "Attributes",
+      "filePath": "src/org/reprap/Attributes.java",
+      "summary": "Class Attributes defined in src/org/reprap/Attributes.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/CartesianPrinter.java",
+      "type": "file",
+      "name": "CartesianPrinter",
+      "filePath": "src/org/reprap/CartesianPrinter.java",
+      "summary": "Java file: CartesianPrinter in package org.reprap.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap"
+    },
+    {
+      "id": "class:src/org/reprap/CartesianPrinter.java:CartesianPrinter",
+      "type": "class",
+      "name": "CartesianPrinter",
+      "filePath": "src/org/reprap/CartesianPrinter.java",
+      "summary": "Class CartesianPrinter defined in src/org/reprap/CartesianPrinter.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/Extruder.java",
+      "type": "file",
+      "name": "Extruder",
+      "filePath": "src/org/reprap/Extruder.java",
+      "summary": "Java file: Extruder in package org.reprap.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "class",
+      "name": "Extruder",
+      "filePath": "src/org/reprap/Extruder.java",
+      "summary": "Class Extruder defined in src/org/reprap/Extruder.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/Gfx3D.java",
+      "type": "file",
+      "name": "Gfx3D",
+      "filePath": "src/org/reprap/Gfx3D.java",
+      "summary": "Java file: Gfx3D in package org.reprap.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap"
+    },
+    {
+      "id": "class:src/org/reprap/Gfx3D.java:Gfx3D",
+      "type": "class",
+      "name": "Gfx3D",
+      "filePath": "src/org/reprap/Gfx3D.java",
+      "summary": "Class Gfx3D defined in src/org/reprap/Gfx3D.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/Main.java",
+      "type": "file",
+      "name": "Main",
+      "filePath": "src/org/reprap/Main.java",
+      "summary": "Java file: Main in package org.reprap.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/Main.java:Main",
+      "type": "class",
+      "name": "Main",
+      "filePath": "src/org/reprap/Main.java",
+      "summary": "Class Main defined in src/org/reprap/Main.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/PolarPrinter.java",
+      "type": "file",
+      "name": "PolarPrinter",
+      "filePath": "src/org/reprap/PolarPrinter.java",
+      "summary": "Java file: PolarPrinter in package org.reprap.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap"
+    },
+    {
+      "id": "class:src/org/reprap/PolarPrinter.java:PolarPrinter",
+      "type": "class",
+      "name": "PolarPrinter",
+      "filePath": "src/org/reprap/PolarPrinter.java",
+      "summary": "Class PolarPrinter defined in src/org/reprap/PolarPrinter.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/Preferences.java",
+      "type": "file",
+      "name": "Preferences",
+      "filePath": "src/org/reprap/Preferences.java",
+      "summary": "Java file: Preferences in package org.reprap.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "class",
+      "name": "Preferences",
+      "filePath": "src/org/reprap/Preferences.java",
+      "summary": "Class Preferences defined in src/org/reprap/Preferences.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/Printer.java",
+      "type": "file",
+      "name": "Printer",
+      "filePath": "src/org/reprap/Printer.java",
+      "summary": "Java file: Printer in package org.reprap.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/Printer.java:Printer",
+      "type": "class",
+      "name": "Printer",
+      "filePath": "src/org/reprap/Printer.java",
+      "summary": "Class Printer defined in src/org/reprap/Printer.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/RepRapException.java",
+      "type": "file",
+      "name": "RepRapException",
+      "filePath": "src/org/reprap/RepRapException.java",
+      "summary": "Java file: RepRapException in package org.reprap.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap"
+    },
+    {
+      "id": "class:src/org/reprap/RepRapException.java:RepRapException",
+      "type": "class",
+      "name": "RepRapException",
+      "filePath": "src/org/reprap/RepRapException.java",
+      "summary": "Class RepRapException defined in src/org/reprap/RepRapException.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/comms/CSGOp.java",
+      "type": "file",
+      "name": "CSGOp",
+      "filePath": "src/org/reprap/comms/CSGOp.java",
+      "summary": "Java file: CSGOp in package org.reprap.comms.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.comms"
+    },
+    {
+      "id": "class:src/org/reprap/comms/CSGOp.java:CSGOp",
+      "type": "class",
+      "name": "CSGOp",
+      "filePath": "src/org/reprap/comms/CSGOp.java",
+      "summary": "Class CSGOp defined in src/org/reprap/comms/CSGOp.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/comms/GCode.java",
+      "type": "file",
+      "name": "GCode",
+      "filePath": "src/org/reprap/comms/GCode.java",
+      "summary": "Java file: GCode in package org.reprap.comms.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.comms",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/comms/GCode.java:GCode",
+      "type": "class",
+      "name": "GCode",
+      "filePath": "src/org/reprap/comms/GCode.java",
+      "summary": "Class GCode defined in src/org/reprap/comms/GCode.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/devices/ExtruderState.java",
+      "type": "file",
+      "name": "ExtruderState",
+      "filePath": "src/org/reprap/devices/ExtruderState.java",
+      "summary": "Java file: ExtruderState in package org.reprap.devices.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.devices"
+    },
+    {
+      "id": "class:src/org/reprap/devices/ExtruderState.java:ExtruderState",
+      "type": "class",
+      "name": "ExtruderState",
+      "filePath": "src/org/reprap/devices/ExtruderState.java",
+      "summary": "Class ExtruderState defined in src/org/reprap/devices/ExtruderState.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/devices/GCodeExtruder.java",
+      "type": "file",
+      "name": "GCodeExtruder",
+      "filePath": "src/org/reprap/devices/GCodeExtruder.java",
+      "summary": "Java file: GCodeExtruder in package org.reprap.devices.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.devices"
+    },
+    {
+      "id": "class:src/org/reprap/devices/GCodeExtruder.java:GCodeExtruder",
+      "type": "class",
+      "name": "GCodeExtruder",
+      "filePath": "src/org/reprap/devices/GCodeExtruder.java",
+      "summary": "Class GCodeExtruder defined in src/org/reprap/devices/GCodeExtruder.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/devices/GenericExtruder.java",
+      "type": "file",
+      "name": "GenericExtruder",
+      "filePath": "src/org/reprap/devices/GenericExtruder.java",
+      "summary": "Java file: GenericExtruder in package org.reprap.devices.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.devices",
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/org/reprap/devices/NullExtruder.java",
+      "type": "file",
+      "name": "NullExtruder",
+      "filePath": "src/org/reprap/devices/NullExtruder.java",
+      "summary": "Java file: NullExtruder in package org.reprap.devices.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.devices"
+    },
+    {
+      "id": "class:src/org/reprap/devices/NullExtruder.java:NullExtruder",
+      "type": "class",
+      "name": "NullExtruder",
+      "filePath": "src/org/reprap/devices/NullExtruder.java",
+      "summary": "Class NullExtruder defined in src/org/reprap/devices/NullExtruder.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/LayerProducer.java",
+      "type": "file",
+      "name": "LayerProducer",
+      "filePath": "src/org/reprap/geometry/LayerProducer.java",
+      "summary": "Java file: LayerProducer in package org.reprap.geometry.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/LayerProducer.java:LayerProducer",
+      "type": "class",
+      "name": "LayerProducer",
+      "filePath": "src/org/reprap/geometry/LayerProducer.java",
+      "summary": "Class LayerProducer defined in src/org/reprap/geometry/LayerProducer.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/LayerRules.java",
+      "type": "file",
+      "name": "LayerRules",
+      "filePath": "src/org/reprap/geometry/LayerRules.java",
+      "summary": "Java file: LayerRules in package org.reprap.geometry.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.geometry",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "class",
+      "name": "LayerRules",
+      "filePath": "src/org/reprap/geometry/LayerRules.java",
+      "summary": "Class LayerRules defined in src/org/reprap/geometry/LayerRules.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/Producer.java",
+      "type": "file",
+      "name": "Producer",
+      "filePath": "src/org/reprap/geometry/Producer.java",
+      "summary": "Java file: Producer in package org.reprap.geometry.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/Producer.java:Producer",
+      "type": "class",
+      "name": "Producer",
+      "filePath": "src/org/reprap/geometry/Producer.java",
+      "summary": "Class Producer defined in src/org/reprap/geometry/Producer.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/BooleanGrid.java",
+      "type": "file",
+      "name": "BooleanGrid",
+      "filePath": "src/org/reprap/geometry/polygons/BooleanGrid.java",
+      "summary": "Java file: BooleanGrid in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source",
+        "high-complexity"
+      ],
+      "package": "org.reprap.geometry.polygons",
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/BooleanGrid.java:BooleanGrid",
+      "type": "class",
+      "name": "BooleanGrid",
+      "filePath": "src/org/reprap/geometry/polygons/BooleanGrid.java",
+      "summary": "Class BooleanGrid defined in src/org/reprap/geometry/polygons/BooleanGrid.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/BooleanGridList.java",
+      "type": "file",
+      "name": "BooleanGridList",
+      "filePath": "src/org/reprap/geometry/polygons/BooleanGridList.java",
+      "summary": "Java file: BooleanGridList in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polygons"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/BooleanGridList.java:BooleanGridList",
+      "type": "class",
+      "name": "BooleanGridList",
+      "filePath": "src/org/reprap/geometry/polygons/BooleanGridList.java",
+      "summary": "Class BooleanGridList defined in src/org/reprap/geometry/polygons/BooleanGridList.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/CSG2D.java",
+      "type": "file",
+      "name": "CSG2D",
+      "filePath": "src/org/reprap/geometry/polygons/CSG2D.java",
+      "summary": "Java file: CSG2D in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.geometry.polygons",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/CSG2D.java:CSG2D",
+      "type": "class",
+      "name": "CSG2D",
+      "filePath": "src/org/reprap/geometry/polygons/CSG2D.java",
+      "summary": "Class CSG2D defined in src/org/reprap/geometry/polygons/CSG2D.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/Circle.java",
+      "type": "file",
+      "name": "Circle",
+      "filePath": "src/org/reprap/geometry/polygons/Circle.java",
+      "summary": "Java file: Circle in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polygons"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/Circle.java:Circle",
+      "type": "class",
+      "name": "Circle",
+      "filePath": "src/org/reprap/geometry/polygons/Circle.java",
+      "summary": "Class Circle defined in src/org/reprap/geometry/polygons/Circle.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/HalfPlane.java",
+      "type": "file",
+      "name": "HalfPlane",
+      "filePath": "src/org/reprap/geometry/polygons/HalfPlane.java",
+      "summary": "Java file: HalfPlane in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polygons"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/HalfPlane.java:HalfPlane",
+      "type": "class",
+      "name": "HalfPlane",
+      "filePath": "src/org/reprap/geometry/polygons/HalfPlane.java",
+      "summary": "Class HalfPlane defined in src/org/reprap/geometry/polygons/HalfPlane.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/Interval.java",
+      "type": "file",
+      "name": "Interval",
+      "filePath": "src/org/reprap/geometry/polygons/Interval.java",
+      "summary": "Java file: Interval in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polygons"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/Interval.java:Interval",
+      "type": "class",
+      "name": "Interval",
+      "filePath": "src/org/reprap/geometry/polygons/Interval.java",
+      "summary": "Class Interval defined in src/org/reprap/geometry/polygons/Interval.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/Line.java",
+      "type": "file",
+      "name": "Line",
+      "filePath": "src/org/reprap/geometry/polygons/Line.java",
+      "summary": "Java file: Line in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polygons"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/Line.java:Line",
+      "type": "class",
+      "name": "Line",
+      "filePath": "src/org/reprap/geometry/polygons/Line.java",
+      "summary": "Class Line defined in src/org/reprap/geometry/polygons/Line.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/ParallelException.java",
+      "type": "file",
+      "name": "ParallelException",
+      "filePath": "src/org/reprap/geometry/polygons/ParallelException.java",
+      "summary": "Java file: ParallelException in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polygons"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/ParallelException.java:ParallelException",
+      "type": "class",
+      "name": "ParallelException",
+      "filePath": "src/org/reprap/geometry/polygons/ParallelException.java",
+      "summary": "Class ParallelException defined in src/org/reprap/geometry/polygons/ParallelException.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/Point2D.java",
+      "type": "file",
+      "name": "Point2D",
+      "filePath": "src/org/reprap/geometry/polygons/Point2D.java",
+      "summary": "Java file: Point2D in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polygons"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/Point2D.java:Point2D",
+      "type": "class",
+      "name": "Point2D",
+      "filePath": "src/org/reprap/geometry/polygons/Point2D.java",
+      "summary": "Class Point2D defined in src/org/reprap/geometry/polygons/Point2D.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/Polygon.java",
+      "type": "file",
+      "name": "Polygon",
+      "filePath": "src/org/reprap/geometry/polygons/Polygon.java",
+      "summary": "Java file: Polygon in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source",
+        "high-complexity"
+      ],
+      "package": "org.reprap.geometry.polygons",
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/Polygon.java:Polygon",
+      "type": "class",
+      "name": "Polygon",
+      "filePath": "src/org/reprap/geometry/polygons/Polygon.java",
+      "summary": "Class Polygon defined in src/org/reprap/geometry/polygons/Polygon.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/PolygonList.java",
+      "type": "file",
+      "name": "PolygonList",
+      "filePath": "src/org/reprap/geometry/polygons/PolygonList.java",
+      "summary": "Java file: PolygonList in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.geometry.polygons",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/PolygonList.java:PolygonList",
+      "type": "class",
+      "name": "PolygonList",
+      "filePath": "src/org/reprap/geometry/polygons/PolygonList.java",
+      "summary": "Class PolygonList defined in src/org/reprap/geometry/polygons/PolygonList.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polygons/Rectangle.java",
+      "type": "file",
+      "name": "Rectangle",
+      "filePath": "src/org/reprap/geometry/polygons/Rectangle.java",
+      "summary": "Java file: Rectangle in package org.reprap.geometry.polygons.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polygons"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polygons/Rectangle.java:Rectangle",
+      "type": "class",
+      "name": "Rectangle",
+      "filePath": "src/org/reprap/geometry/polygons/Rectangle.java",
+      "summary": "Class Rectangle defined in src/org/reprap/geometry/polygons/Rectangle.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "type": "file",
+      "name": "AllSTLsToBuild",
+      "filePath": "src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "summary": "Java file: AllSTLsToBuild in package org.reprap.geometry.polyhedra.",
+      "tags": [
+        "java",
+        "source",
+        "high-complexity"
+      ],
+      "package": "org.reprap.geometry.polyhedra",
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:AllSTLsToBuild",
+      "type": "class",
+      "name": "AllSTLsToBuild",
+      "filePath": "src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "summary": "Class AllSTLsToBuild defined in src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:LineSegment",
+      "type": "class",
+      "name": "LineSegment",
+      "filePath": "src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "summary": "Class LineSegment defined in src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:SliceCache",
+      "type": "class",
+      "name": "SliceCache",
+      "filePath": "src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "summary": "Class SliceCache defined in src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polyhedra/Box.java",
+      "type": "file",
+      "name": "Box",
+      "filePath": "src/org/reprap/geometry/polyhedra/Box.java",
+      "summary": "Java file: Box in package org.reprap.geometry.polyhedra.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polyhedra"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polyhedra/Box.java:Box",
+      "type": "class",
+      "name": "Box",
+      "filePath": "src/org/reprap/geometry/polyhedra/Box.java",
+      "summary": "Class Box defined in src/org/reprap/geometry/polyhedra/Box.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polyhedra/CSG3D.java",
+      "type": "file",
+      "name": "CSG3D",
+      "filePath": "src/org/reprap/geometry/polyhedra/CSG3D.java",
+      "summary": "Java file: CSG3D in package org.reprap.geometry.polyhedra.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.geometry.polyhedra",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polyhedra/CSG3D.java:CSG3D",
+      "type": "class",
+      "name": "CSG3D",
+      "filePath": "src/org/reprap/geometry/polyhedra/CSG3D.java",
+      "summary": "Class CSG3D defined in src/org/reprap/geometry/polyhedra/CSG3D.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polyhedra/CSGReader.java",
+      "type": "file",
+      "name": "CSGReader",
+      "filePath": "src/org/reprap/geometry/polyhedra/CSGReader.java",
+      "summary": "Java file: CSGReader in package org.reprap.geometry.polyhedra.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.geometry.polyhedra",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polyhedra/CSGReader.java:CSGReader",
+      "type": "class",
+      "name": "CSGReader",
+      "filePath": "src/org/reprap/geometry/polyhedra/CSGReader.java",
+      "summary": "Class CSGReader defined in src/org/reprap/geometry/polyhedra/CSGReader.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polyhedra/HalfSpace.java",
+      "type": "file",
+      "name": "HalfSpace",
+      "filePath": "src/org/reprap/geometry/polyhedra/HalfSpace.java",
+      "summary": "Java file: HalfSpace in package org.reprap.geometry.polyhedra.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polyhedra"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polyhedra/HalfSpace.java:HalfSpace",
+      "type": "class",
+      "name": "HalfSpace",
+      "filePath": "src/org/reprap/geometry/polyhedra/HalfSpace.java",
+      "summary": "Class HalfSpace defined in src/org/reprap/geometry/polyhedra/HalfSpace.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polyhedra/Point3D.java",
+      "type": "file",
+      "name": "Point3D",
+      "filePath": "src/org/reprap/geometry/polyhedra/Point3D.java",
+      "summary": "Java file: Point3D in package org.reprap.geometry.polyhedra.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polyhedra"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polyhedra/Point3D.java:Point3D",
+      "type": "class",
+      "name": "Point3D",
+      "filePath": "src/org/reprap/geometry/polyhedra/Point3D.java",
+      "summary": "Class Point3D defined in src/org/reprap/geometry/polyhedra/Point3D.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polyhedra/Primitives.java",
+      "type": "file",
+      "name": "Primitives",
+      "filePath": "src/org/reprap/geometry/polyhedra/Primitives.java",
+      "summary": "Java file: Primitives in package org.reprap.geometry.polyhedra.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.geometry.polyhedra"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polyhedra/Primitives.java:Primitives",
+      "type": "class",
+      "name": "Primitives",
+      "filePath": "src/org/reprap/geometry/polyhedra/Primitives.java",
+      "summary": "Class Primitives defined in src/org/reprap/geometry/polyhedra/Primitives.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/geometry/polyhedra/STLObject.java",
+      "type": "file",
+      "name": "STLObject",
+      "filePath": "src/org/reprap/geometry/polyhedra/STLObject.java",
+      "summary": "Java file: STLObject in package org.reprap.geometry.polyhedra.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.geometry.polyhedra",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/geometry/polyhedra/STLObject.java:STLObject",
+      "type": "class",
+      "name": "STLObject",
+      "filePath": "src/org/reprap/geometry/polyhedra/STLObject.java",
+      "summary": "Class STLObject defined in src/org/reprap/geometry/polyhedra/STLObject.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/ContinuationMesage.java",
+      "type": "file",
+      "name": "ContinuationMesage",
+      "filePath": "src/org/reprap/gui/ContinuationMesage.java",
+      "summary": "Java file: ContinuationMesage in package org.reprap.gui.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.gui"
+    },
+    {
+      "id": "class:src/org/reprap/gui/ContinuationMesage.java:ContinuationMesage",
+      "type": "class",
+      "name": "ContinuationMesage",
+      "filePath": "src/org/reprap/gui/ContinuationMesage.java",
+      "summary": "Class ContinuationMesage defined in src/org/reprap/gui/ContinuationMesage.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/MouseObject.java",
+      "type": "file",
+      "name": "MouseObject",
+      "filePath": "src/org/reprap/gui/MouseObject.java",
+      "summary": "Java file: MouseObject in package org.reprap.gui.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.gui"
+    },
+    {
+      "id": "class:src/org/reprap/gui/MouseObject.java:MouseObject",
+      "type": "class",
+      "name": "MouseObject",
+      "filePath": "src/org/reprap/gui/MouseObject.java",
+      "summary": "Class MouseObject defined in src/org/reprap/gui/MouseObject.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/Panel3D.java",
+      "type": "file",
+      "name": "Panel3D",
+      "filePath": "src/org/reprap/gui/Panel3D.java",
+      "summary": "Java file: Panel3D in package org.reprap.gui.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.gui"
+    },
+    {
+      "id": "class:src/org/reprap/gui/Panel3D.java:Panel3D",
+      "type": "class",
+      "name": "Panel3D",
+      "filePath": "src/org/reprap/gui/Panel3D.java",
+      "summary": "Class Panel3D defined in src/org/reprap/gui/Panel3D.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/PreferencesValue.java",
+      "type": "file",
+      "name": "PreferencesValue",
+      "filePath": "src/org/reprap/gui/PreferencesValue.java",
+      "summary": "Java file: PreferencesValue in package org.reprap.gui.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.gui"
+    },
+    {
+      "id": "class:src/org/reprap/gui/PreferencesValue.java:PreferencesValue",
+      "type": "class",
+      "name": "PreferencesValue",
+      "filePath": "src/org/reprap/gui/PreferencesValue.java",
+      "summary": "Class PreferencesValue defined in src/org/reprap/gui/PreferencesValue.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "class:src/org/reprap/gui/PreferencesValue.java:BooleanChoice",
+      "type": "class",
+      "name": "BooleanChoice",
+      "filePath": "src/org/reprap/gui/PreferencesValue.java",
+      "summary": "Class BooleanChoice defined in src/org/reprap/gui/PreferencesValue.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/RepRapBuild.java",
+      "type": "file",
+      "name": "RepRapBuild",
+      "filePath": "src/org/reprap/gui/RepRapBuild.java",
+      "summary": "Java file: RepRapBuild in package org.reprap.gui.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.gui",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/gui/RepRapBuild.java:that",
+      "type": "class",
+      "name": "that",
+      "filePath": "src/org/reprap/gui/RepRapBuild.java",
+      "summary": "Class that defined in src/org/reprap/gui/RepRapBuild.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "class:src/org/reprap/gui/RepRapBuild.java:RepRapBuild",
+      "type": "class",
+      "name": "RepRapBuild",
+      "filePath": "src/org/reprap/gui/RepRapBuild.java",
+      "summary": "Class RepRapBuild defined in src/org/reprap/gui/RepRapBuild.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/RepRapPreferences.java",
+      "type": "file",
+      "name": "RepRapPreferences",
+      "filePath": "src/org/reprap/gui/RepRapPreferences.java",
+      "summary": "Java file: RepRapPreferences in package org.reprap.gui.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.gui",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/gui/RepRapPreferences.java:RepRapPreferences",
+      "type": "class",
+      "name": "RepRapPreferences",
+      "filePath": "src/org/reprap/gui/RepRapPreferences.java",
+      "summary": "Class RepRapPreferences defined in src/org/reprap/gui/RepRapPreferences.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/StatusMessage.java",
+      "type": "file",
+      "name": "StatusMessage",
+      "filePath": "src/org/reprap/gui/StatusMessage.java",
+      "summary": "Java file: StatusMessage in package org.reprap.gui.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.gui"
+    },
+    {
+      "id": "class:src/org/reprap/gui/StatusMessage.java:StatusMessage",
+      "type": "class",
+      "name": "StatusMessage",
+      "filePath": "src/org/reprap/gui/StatusMessage.java",
+      "summary": "Class StatusMessage defined in src/org/reprap/gui/StatusMessage.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/Utility.java",
+      "type": "file",
+      "name": "Utility",
+      "filePath": "src/org/reprap/gui/Utility.java",
+      "summary": "Java file: Utility in package org.reprap.gui.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.gui"
+    },
+    {
+      "id": "class:src/org/reprap/gui/Utility.java:Utility",
+      "type": "class",
+      "name": "Utility",
+      "filePath": "src/org/reprap/gui/Utility.java",
+      "summary": "Class Utility defined in src/org/reprap/gui/Utility.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/botConsole/BotConsoleFrame.java",
+      "type": "file",
+      "name": "BotConsoleFrame",
+      "filePath": "src/org/reprap/gui/botConsole/BotConsoleFrame.java",
+      "summary": "Java file: BotConsoleFrame in package org.reprap.gui.botConsole.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.gui.botConsole"
+    },
+    {
+      "id": "class:src/org/reprap/gui/botConsole/BotConsoleFrame.java:BotConsoleFrame",
+      "type": "class",
+      "name": "BotConsoleFrame",
+      "filePath": "src/org/reprap/gui/botConsole/BotConsoleFrame.java",
+      "summary": "Class BotConsoleFrame defined in src/org/reprap/gui/botConsole/BotConsoleFrame.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java",
+      "type": "file",
+      "name": "GenericExtruderTabPanel",
+      "filePath": "src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java",
+      "summary": "Java file: GenericExtruderTabPanel in package org.reprap.gui.botConsole.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.gui.botConsole",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java:GenericExtruderTabPanel",
+      "type": "class",
+      "name": "GenericExtruderTabPanel",
+      "filePath": "src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java",
+      "summary": "Class GenericExtruderTabPanel defined in src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/botConsole/PrintTabFrame.java",
+      "type": "file",
+      "name": "PrintTabFrame",
+      "filePath": "src/org/reprap/gui/botConsole/PrintTabFrame.java",
+      "summary": "Java file: PrintTabFrame in package org.reprap.gui.botConsole.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.gui.botConsole",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/gui/botConsole/PrintTabFrame.java:PrintTabFrame",
+      "type": "class",
+      "name": "PrintTabFrame",
+      "filePath": "src/org/reprap/gui/botConsole/PrintTabFrame.java",
+      "summary": "Class PrintTabFrame defined in src/org/reprap/gui/botConsole/PrintTabFrame.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/botConsole/StepperPositionJPanel.java",
+      "type": "file",
+      "name": "StepperPositionJPanel",
+      "filePath": "src/org/reprap/gui/botConsole/StepperPositionJPanel.java",
+      "summary": "Java file: StepperPositionJPanel in package org.reprap.gui.botConsole.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.gui.botConsole"
+    },
+    {
+      "id": "class:src/org/reprap/gui/botConsole/StepperPositionJPanel.java:StepperPositionJPanel",
+      "type": "class",
+      "name": "StepperPositionJPanel",
+      "filePath": "src/org/reprap/gui/botConsole/StepperPositionJPanel.java",
+      "summary": "Class StepperPositionJPanel defined in src/org/reprap/gui/botConsole/StepperPositionJPanel.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/gui/botConsole/XYZTabPanel.java",
+      "type": "file",
+      "name": "XYZTabPanel",
+      "filePath": "src/org/reprap/gui/botConsole/XYZTabPanel.java",
+      "summary": "Java file: XYZTabPanel in package org.reprap.gui.botConsole.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.gui.botConsole",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/gui/botConsole/XYZTabPanel.java:XYZTabPanel",
+      "type": "class",
+      "name": "XYZTabPanel",
+      "filePath": "src/org/reprap/gui/botConsole/XYZTabPanel.java",
+      "summary": "Class XYZTabPanel defined in src/org/reprap/gui/botConsole/XYZTabPanel.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/machines/GCodeRepRap.java",
+      "type": "file",
+      "name": "GCodeRepRap",
+      "filePath": "src/org/reprap/machines/GCodeRepRap.java",
+      "summary": "Java file: GCodeRepRap in package org.reprap.machines.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.machines",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/machines/GCodeRepRap.java:GCodeRepRap",
+      "type": "class",
+      "name": "GCodeRepRap",
+      "filePath": "src/org/reprap/machines/GCodeRepRap.java",
+      "summary": "Class GCodeRepRap defined in src/org/reprap/machines/GCodeRepRap.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/machines/GenericRepRap.java",
+      "type": "file",
+      "name": "GenericRepRap",
+      "filePath": "src/org/reprap/machines/GenericRepRap.java",
+      "summary": "Java file: GenericRepRap in package org.reprap.machines.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.machines",
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/org/reprap/machines/MachineFactory.java",
+      "type": "file",
+      "name": "MachineFactory",
+      "filePath": "src/org/reprap/machines/MachineFactory.java",
+      "summary": "Java file: MachineFactory in package org.reprap.machines.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.machines"
+    },
+    {
+      "id": "class:src/org/reprap/machines/MachineFactory.java:MachineFactory",
+      "type": "class",
+      "name": "MachineFactory",
+      "filePath": "src/org/reprap/machines/MachineFactory.java",
+      "summary": "Class MachineFactory defined in src/org/reprap/machines/MachineFactory.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/machines/Simulator.java",
+      "type": "file",
+      "name": "Simulator",
+      "filePath": "src/org/reprap/machines/Simulator.java",
+      "summary": "Java file: Simulator in package org.reprap.machines.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.machines"
+    },
+    {
+      "id": "class:src/org/reprap/machines/Simulator.java:Simulator",
+      "type": "class",
+      "name": "Simulator",
+      "filePath": "src/org/reprap/machines/Simulator.java",
+      "summary": "Class Simulator defined in src/org/reprap/machines/Simulator.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/machines/VelocityProfile.java",
+      "type": "file",
+      "name": "VelocityProfile",
+      "filePath": "src/org/reprap/machines/VelocityProfile.java",
+      "summary": "Java file: VelocityProfile in package org.reprap.machines.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.machines"
+    },
+    {
+      "id": "class:src/org/reprap/machines/VelocityProfile.java:VelocityProfile",
+      "type": "class",
+      "name": "VelocityProfile",
+      "filePath": "src/org/reprap/machines/VelocityProfile.java",
+      "summary": "Class VelocityProfile defined in src/org/reprap/machines/VelocityProfile.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/pcb/GerberGCode.java",
+      "type": "file",
+      "name": "GerberGCode",
+      "filePath": "src/org/reprap/pcb/GerberGCode.java",
+      "summary": "Java file: GerberGCode in package org.reprap.pcb.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.pcb"
+    },
+    {
+      "id": "class:src/org/reprap/pcb/GerberGCode.java:GerberGCode",
+      "type": "class",
+      "name": "GerberGCode",
+      "filePath": "src/org/reprap/pcb/GerberGCode.java",
+      "summary": "Class GerberGCode defined in src/org/reprap/pcb/GerberGCode.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/pcb/PCB.java",
+      "type": "file",
+      "name": "PCB",
+      "filePath": "src/org/reprap/pcb/PCB.java",
+      "summary": "Java file: PCB in package org.reprap.pcb.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.pcb",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/pcb/PCB.java:PCB",
+      "type": "class",
+      "name": "PCB",
+      "filePath": "src/org/reprap/pcb/PCB.java",
+      "summary": "Class PCB defined in src/org/reprap/pcb/PCB.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/CodeGenerator.java",
+      "type": "file",
+      "name": "CodeGenerator",
+      "filePath": "src/org/reprap/utilities/CodeGenerator.java",
+      "summary": "Java file: CodeGenerator in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.utilities",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/CodeGenerator.java:CodeGenerator",
+      "type": "class",
+      "name": "CodeGenerator",
+      "filePath": "src/org/reprap/utilities/CodeGenerator.java",
+      "summary": "Class CodeGenerator defined in src/org/reprap/utilities/CodeGenerator.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/Debug.java",
+      "type": "file",
+      "name": "Debug",
+      "filePath": "src/org/reprap/utilities/Debug.java",
+      "summary": "Java file: Debug in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.utilities"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "class",
+      "name": "Debug",
+      "filePath": "src/org/reprap/utilities/Debug.java",
+      "summary": "Class Debug defined in src/org/reprap/utilities/Debug.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/ExtensionFileFilter.java",
+      "type": "file",
+      "name": "ExtensionFileFilter",
+      "filePath": "src/org/reprap/utilities/ExtensionFileFilter.java",
+      "summary": "Java file: ExtensionFileFilter in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.utilities"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/ExtensionFileFilter.java:ExtensionFileFilter",
+      "type": "class",
+      "name": "ExtensionFileFilter",
+      "filePath": "src/org/reprap/utilities/ExtensionFileFilter.java",
+      "summary": "Class ExtensionFileFilter defined in src/org/reprap/utilities/ExtensionFileFilter.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/FilterGenerator.java",
+      "type": "file",
+      "name": "FilterGenerator",
+      "filePath": "src/org/reprap/utilities/FilterGenerator.java",
+      "summary": "Java file: FilterGenerator in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.utilities"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/FilterGenerator.java:FilterGenerator",
+      "type": "class",
+      "name": "FilterGenerator",
+      "filePath": "src/org/reprap/utilities/FilterGenerator.java",
+      "summary": "Class FilterGenerator defined in src/org/reprap/utilities/FilterGenerator.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/RFO.java",
+      "type": "file",
+      "name": "RFO",
+      "filePath": "src/org/reprap/utilities/RFO.java",
+      "summary": "Java file: RFO in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.utilities",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/RFO.java:RFO",
+      "type": "class",
+      "name": "RFO",
+      "filePath": "src/org/reprap/utilities/RFO.java",
+      "summary": "Class RFO defined in src/org/reprap/utilities/RFO.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/RepRapUtils.java",
+      "type": "file",
+      "name": "RepRapUtils",
+      "filePath": "src/org/reprap/utilities/RepRapUtils.java",
+      "summary": "Java file: RepRapUtils in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.utilities"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/RepRapUtils.java:RepRapUtils",
+      "type": "class",
+      "name": "RepRapUtils",
+      "filePath": "src/org/reprap/utilities/RepRapUtils.java",
+      "summary": "Class RepRapUtils defined in src/org/reprap/utilities/RepRapUtils.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/RrDeleteOnExit.java",
+      "type": "file",
+      "name": "RrDeleteOnExit",
+      "filePath": "src/org/reprap/utilities/RrDeleteOnExit.java",
+      "summary": "Java file: RrDeleteOnExit in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.utilities"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/RrDeleteOnExit.java:RrDeleteOnExit",
+      "type": "class",
+      "name": "RrDeleteOnExit",
+      "filePath": "src/org/reprap/utilities/RrDeleteOnExit.java",
+      "summary": "Class RrDeleteOnExit defined in src/org/reprap/utilities/RrDeleteOnExit.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/RrGraphics.java",
+      "type": "file",
+      "name": "RrGraphics",
+      "filePath": "src/org/reprap/utilities/RrGraphics.java",
+      "summary": "Java file: RrGraphics in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.utilities",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "class",
+      "name": "RrGraphics",
+      "filePath": "src/org/reprap/utilities/RrGraphics.java",
+      "summary": "Class RrGraphics defined in src/org/reprap/utilities/RrGraphics.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/StlFile.java",
+      "type": "file",
+      "name": "StlFile",
+      "filePath": "src/org/reprap/utilities/StlFile.java",
+      "summary": "Java file: StlFile in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source",
+        "medium-complexity"
+      ],
+      "package": "org.reprap.utilities",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/StlFile.java:StlFile",
+      "type": "class",
+      "name": "StlFile",
+      "filePath": "src/org/reprap/utilities/StlFile.java",
+      "summary": "Class StlFile defined in src/org/reprap/utilities/StlFile.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/StlFileParser.java",
+      "type": "file",
+      "name": "StlFileParser",
+      "filePath": "src/org/reprap/utilities/StlFileParser.java",
+      "summary": "Java file: StlFileParser in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.utilities"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/StlFileParser.java:StlFileParser",
+      "type": "class",
+      "name": "StlFileParser",
+      "filePath": "src/org/reprap/utilities/StlFileParser.java",
+      "summary": "Class StlFileParser defined in src/org/reprap/utilities/StlFileParser.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/SvgFileParser.java",
+      "type": "file",
+      "name": "SvgFileParser",
+      "filePath": "src/org/reprap/utilities/SvgFileParser.java",
+      "summary": "Java file: SvgFileParser in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.utilities"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/SvgFileParser.java:SvgFileParser",
+      "type": "class",
+      "name": "SvgFileParser",
+      "filePath": "src/org/reprap/utilities/SvgFileParser.java",
+      "summary": "Class SvgFileParser defined in src/org/reprap/utilities/SvgFileParser.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    },
+    {
+      "id": "file:src/org/reprap/utilities/Timer.java",
+      "type": "file",
+      "name": "Timer",
+      "filePath": "src/org/reprap/utilities/Timer.java",
+      "summary": "Java file: Timer in package org.reprap.utilities.",
+      "tags": [
+        "java",
+        "source"
+      ],
+      "package": "org.reprap.utilities"
+    },
+    {
+      "id": "class:src/org/reprap/utilities/Timer.java:Timer",
+      "type": "class",
+      "name": "Timer",
+      "filePath": "src/org/reprap/utilities/Timer.java",
+      "summary": "Class Timer defined in src/org/reprap/utilities/Timer.java",
+      "tags": [
+        "java",
+        "class"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/org/reprap/Attributes.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/CartesianPrinter.java",
+      "target": "class:src/org/reprap/CartesianPrinter.java:CartesianPrinter",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/Extruder.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/Gfx3D.java",
+      "target": "class:src/org/reprap/Gfx3D.java:Gfx3D",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/Main.java",
+      "target": "class:src/org/reprap/Main.java:Main",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/PolarPrinter.java",
+      "target": "class:src/org/reprap/PolarPrinter.java:PolarPrinter",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/Preferences.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/Printer.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/RepRapException.java",
+      "target": "class:src/org/reprap/RepRapException.java:RepRapException",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/comms/CSGOp.java",
+      "target": "class:src/org/reprap/comms/CSGOp.java:CSGOp",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/comms/GCode.java",
+      "target": "class:src/org/reprap/comms/GCode.java:GCode",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/devices/ExtruderState.java",
+      "target": "class:src/org/reprap/devices/ExtruderState.java:ExtruderState",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/devices/GCodeExtruder.java",
+      "target": "class:src/org/reprap/devices/GCodeExtruder.java:GCodeExtruder",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/devices/NullExtruder.java",
+      "target": "class:src/org/reprap/devices/NullExtruder.java:NullExtruder",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerProducer.java",
+      "target": "class:src/org/reprap/geometry/LayerProducer.java:LayerProducer",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerRules.java",
+      "target": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/geometry/Producer.java:Producer",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/BooleanGrid.java",
+      "target": "class:src/org/reprap/geometry/polygons/BooleanGrid.java:BooleanGrid",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/BooleanGridList.java",
+      "target": "class:src/org/reprap/geometry/polygons/BooleanGridList.java:BooleanGridList",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/CSG2D.java",
+      "target": "class:src/org/reprap/geometry/polygons/CSG2D.java:CSG2D",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Circle.java",
+      "target": "class:src/org/reprap/geometry/polygons/Circle.java:Circle",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/HalfPlane.java",
+      "target": "class:src/org/reprap/geometry/polygons/HalfPlane.java:HalfPlane",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Interval.java",
+      "target": "class:src/org/reprap/geometry/polygons/Interval.java:Interval",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Line.java",
+      "target": "class:src/org/reprap/geometry/polygons/Line.java:Line",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/ParallelException.java",
+      "target": "class:src/org/reprap/geometry/polygons/ParallelException.java:ParallelException",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Point2D.java",
+      "target": "class:src/org/reprap/geometry/polygons/Point2D.java:Point2D",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Polygon.java",
+      "target": "class:src/org/reprap/geometry/polygons/Polygon.java:Polygon",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/PolygonList.java",
+      "target": "class:src/org/reprap/geometry/polygons/PolygonList.java:PolygonList",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Rectangle.java",
+      "target": "class:src/org/reprap/geometry/polygons/Rectangle.java:Rectangle",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:AllSTLsToBuild",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:LineSegment",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:SliceCache",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/Box.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/Box.java:Box",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/CSG3D.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/CSG3D.java:CSG3D",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/CSGReader.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/CSGReader.java:CSGReader",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/HalfSpace.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/HalfSpace.java:HalfSpace",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/Point3D.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/Point3D.java:Point3D",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/Primitives.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/Primitives.java:Primitives",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/STLObject.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/STLObject.java:STLObject",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/ContinuationMesage.java",
+      "target": "class:src/org/reprap/gui/ContinuationMesage.java:ContinuationMesage",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/MouseObject.java",
+      "target": "class:src/org/reprap/gui/MouseObject.java:MouseObject",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/Panel3D.java",
+      "target": "class:src/org/reprap/gui/Panel3D.java:Panel3D",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/PreferencesValue.java",
+      "target": "class:src/org/reprap/gui/PreferencesValue.java:PreferencesValue",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/PreferencesValue.java",
+      "target": "class:src/org/reprap/gui/PreferencesValue.java:BooleanChoice",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/gui/RepRapBuild.java:that",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/gui/RepRapBuild.java:RepRapBuild",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapPreferences.java",
+      "target": "class:src/org/reprap/gui/RepRapPreferences.java:RepRapPreferences",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/StatusMessage.java",
+      "target": "class:src/org/reprap/gui/StatusMessage.java:StatusMessage",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/Utility.java",
+      "target": "class:src/org/reprap/gui/Utility.java:Utility",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/BotConsoleFrame.java",
+      "target": "class:src/org/reprap/gui/botConsole/BotConsoleFrame.java:BotConsoleFrame",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java",
+      "target": "class:src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java:GenericExtruderTabPanel",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/PrintTabFrame.java",
+      "target": "class:src/org/reprap/gui/botConsole/PrintTabFrame.java:PrintTabFrame",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/StepperPositionJPanel.java",
+      "target": "class:src/org/reprap/gui/botConsole/StepperPositionJPanel.java:StepperPositionJPanel",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/XYZTabPanel.java",
+      "target": "class:src/org/reprap/gui/botConsole/XYZTabPanel.java:XYZTabPanel",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/machines/GCodeRepRap.java",
+      "target": "class:src/org/reprap/machines/GCodeRepRap.java:GCodeRepRap",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/machines/MachineFactory.java",
+      "target": "class:src/org/reprap/machines/MachineFactory.java:MachineFactory",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/machines/Simulator.java",
+      "target": "class:src/org/reprap/machines/Simulator.java:Simulator",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/machines/VelocityProfile.java",
+      "target": "class:src/org/reprap/machines/VelocityProfile.java:VelocityProfile",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/pcb/GerberGCode.java",
+      "target": "class:src/org/reprap/pcb/GerberGCode.java:GerberGCode",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/pcb/PCB.java",
+      "target": "class:src/org/reprap/pcb/PCB.java:PCB",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/CodeGenerator.java",
+      "target": "class:src/org/reprap/utilities/CodeGenerator.java:CodeGenerator",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/Debug.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/ExtensionFileFilter.java",
+      "target": "class:src/org/reprap/utilities/ExtensionFileFilter.java:ExtensionFileFilter",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/FilterGenerator.java",
+      "target": "class:src/org/reprap/utilities/FilterGenerator.java:FilterGenerator",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RFO.java",
+      "target": "class:src/org/reprap/utilities/RFO.java:RFO",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RepRapUtils.java",
+      "target": "class:src/org/reprap/utilities/RepRapUtils.java:RepRapUtils",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RrDeleteOnExit.java",
+      "target": "class:src/org/reprap/utilities/RrDeleteOnExit.java:RrDeleteOnExit",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RrGraphics.java",
+      "target": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/StlFile.java",
+      "target": "class:src/org/reprap/utilities/StlFile.java:StlFile",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/StlFileParser.java",
+      "target": "class:src/org/reprap/utilities/StlFileParser.java:StlFileParser",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/SvgFileParser.java",
+      "target": "class:src/org/reprap/utilities/SvgFileParser.java:SvgFileParser",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/utilities/Timer.java",
+      "target": "class:src/org/reprap/utilities/Timer.java:Timer",
+      "type": "contains",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/org/reprap/Attributes.java",
+      "target": "file:src/org/reprap/devices/GenericExtruder.java",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Attributes.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/STLObject.java:STLObject",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Attributes.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Extruder.java",
+      "target": "class:src/org/reprap/devices/ExtruderState.java:ExtruderState",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Gfx3D.java",
+      "target": "class:src/org/reprap/comms/GCode.java:GCode",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Gfx3D.java",
+      "target": "class:src/org/reprap/utilities/StlFile.java:StlFile",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Gfx3D.java",
+      "target": "class:src/org/reprap/utilities/SvgFileParser.java:SvgFileParser",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Main.java",
+      "target": "class:src/org/reprap/geometry/Producer.java:Producer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Main.java",
+      "target": "class:src/org/reprap/machines/MachineFactory.java:MachineFactory",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Main.java",
+      "target": "class:src/org/reprap/gui/RepRapBuild.java:RepRapBuild",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Main.java",
+      "target": "class:src/org/reprap/gui/Utility.java:Utility",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Main.java",
+      "target": "class:src/org/reprap/gui/botConsole/BotConsoleFrame.java:BotConsoleFrame",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Main.java",
+      "target": "class:src/org/reprap/utilities/ExtensionFileFilter.java:ExtensionFileFilter",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Main.java",
+      "target": "class:src/org/reprap/utilities/RrDeleteOnExit.java:RrDeleteOnExit",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Main.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Main.java",
+      "target": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Preferences.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Preferences.java",
+      "target": "class:src/org/reprap/utilities/RepRapUtils.java:RepRapUtils",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Printer.java",
+      "target": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Printer.java",
+      "target": "class:src/org/reprap/geometry/polygons/Point2D.java:Point2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/Printer.java",
+      "target": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/comms/GCode.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/comms/GCode.java",
+      "target": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/comms/GCode.java",
+      "target": "class:src/org/reprap/utilities/ExtensionFileFilter.java:ExtensionFileFilter",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/comms/GCode.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/comms/GCode.java",
+      "target": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/devices/GCodeExtruder.java",
+      "target": "class:src/org/reprap/comms/GCode.java:GCode",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/devices/GCodeExtruder.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/devices/GCodeExtruder.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/devices/GCodeExtruder.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/devices/GenericExtruder.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/devices/GenericExtruder.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/devices/GenericExtruder.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/devices/GenericExtruder.java",
+      "target": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/devices/GenericExtruder.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/devices/NullExtruder.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerProducer.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerProducer.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerProducer.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerProducer.java",
+      "target": "class:src/org/reprap/geometry/polygons/Point2D.java:Point2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerProducer.java",
+      "target": "class:src/org/reprap/geometry/polygons/Polygon.java:Polygon",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerProducer.java",
+      "target": "class:src/org/reprap/geometry/polygons/PolygonList.java:PolygonList",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerProducer.java",
+      "target": "class:src/org/reprap/geometry/polygons/Rectangle.java:Rectangle",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerProducer.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerProducer.java",
+      "target": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerRules.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerRules.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerRules.java",
+      "target": "class:src/org/reprap/geometry/polygons/HalfPlane.java:HalfPlane",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerRules.java",
+      "target": "class:src/org/reprap/geometry/polygons/Rectangle.java:Rectangle",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerRules.java",
+      "target": "class:src/org/reprap/geometry/polygons/Point2D.java:Point2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerRules.java",
+      "target": "class:src/org/reprap/geometry/polygons/PolygonList.java:PolygonList",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerRules.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:AllSTLsToBuild",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerRules.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/LayerRules.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/gui/RepRapBuild.java:RepRapBuild",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/geometry/polygons/Point2D.java:Point2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/geometry/polygons/Rectangle.java:Rectangle",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/geometry/polygons/PolygonList.java:PolygonList",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/geometry/polygons/Polygon.java:Polygon",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/geometry/polygons/CSG2D.java:CSG2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/geometry/polygons/BooleanGrid.java:BooleanGrid",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/Producer.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:AllSTLsToBuild",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/BooleanGrid.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/BooleanGrid.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/BooleanGrid.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/BooleanGridList.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/BooleanGridList.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/BooleanGridList.java",
+      "target": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/BooleanGridList.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/CSG2D.java",
+      "target": "class:src/org/reprap/comms/CSGOp.java:CSGOp",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/CSG2D.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/CSG3D.java:CSG3D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/CSG2D.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/Point3D.java:Point3D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/CSG2D.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Circle.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/HalfPlane.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/HalfSpace.java:HalfSpace",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Interval.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Polygon.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Polygon.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Polygon.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Polygon.java",
+      "target": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Polygon.java",
+      "target": "class:src/org/reprap/machines/VelocityProfile.java:VelocityProfile",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Polygon.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/PolygonList.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/PolygonList.java",
+      "target": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/PolygonList.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polygons/Rectangle.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polygons/BooleanGrid.java:BooleanGrid",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polygons/BooleanGridList.java:BooleanGridList",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polygons/CSG2D.java:CSG2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polygons/HalfPlane.java:HalfPlane",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polygons/Interval.java:Interval",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polygons/Point2D.java:Point2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polygons/Polygon.java:Polygon",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polygons/PolygonList.java:PolygonList",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/geometry/polygons/Rectangle.java:Rectangle",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/utilities/RFO.java:RFO",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+      "target": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/Box.java",
+      "target": "class:src/org/reprap/geometry/polygons/Interval.java:Interval",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/CSG3D.java",
+      "target": "class:src/org/reprap/comms/CSGOp.java:CSGOp",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/CSG3D.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/CSG3D.java",
+      "target": "class:src/org/reprap/geometry/polygons/Interval.java:Interval",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/CSGReader.java",
+      "target": "class:src/org/reprap/comms/CSGOp.java:CSGOp",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/CSGReader.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/HalfSpace.java",
+      "target": "class:src/org/reprap/geometry/polygons/Interval.java:Interval",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/STLObject.java",
+      "target": "class:src/org/reprap/utilities/StlFile.java:StlFile",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/STLObject.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/STLObject.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/STLObject.java",
+      "target": "class:src/org/reprap/gui/MouseObject.java:MouseObject",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/geometry/polyhedra/STLObject.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/MouseObject.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/STLObject.java:STLObject",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/Panel3D.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/STLObject.java:STLObject",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/Panel3D.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/utilities/RFO.java:RFO",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/geometry/polygons/Point2D.java:Point2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:AllSTLsToBuild",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/STLObject.java:STLObject",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/gui/botConsole/PrintTabFrame.java:PrintTabFrame",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapBuild.java",
+      "target": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/RepRapPreferences.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/BotConsoleFrame.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/BotConsoleFrame.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java",
+      "target": "class:src/org/reprap/utilities/Timer.java:Timer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/PrintTabFrame.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/PrintTabFrame.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/PrintTabFrame.java",
+      "target": "class:src/org/reprap/machines/GCodeRepRap.java:GCodeRepRap",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/PrintTabFrame.java",
+      "target": "class:src/org/reprap/pcb/PCB.java:PCB",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/StepperPositionJPanel.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/StepperPositionJPanel.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/StepperPositionJPanel.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/XYZTabPanel.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/gui/botConsole/XYZTabPanel.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GCodeRepRap.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GCodeRepRap.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GCodeRepRap.java",
+      "target": "class:src/org/reprap/comms/GCode.java:GCode",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GCodeRepRap.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GCodeRepRap.java",
+      "target": "class:src/org/reprap/devices/GCodeExtruder.java:GCodeExtruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GCodeRepRap.java",
+      "target": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GCodeRepRap.java",
+      "target": "class:src/org/reprap/geometry/polygons/Point2D.java:Point2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/CartesianPrinter.java:CartesianPrinter",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/RepRapException.java:RepRapException",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/devices/NullExtruder.java:NullExtruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "file:src/org/reprap/devices/GenericExtruder.java",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/gui/ContinuationMesage.java:ContinuationMesage",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/gui/StatusMessage.java:StatusMessage",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/utilities/Timer.java:Timer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/utilities/ExtensionFileFilter.java:ExtensionFileFilter",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/geometry/polygons/Point2D.java:Point2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/geometry/polygons/Rectangle.java:Rectangle",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/GenericRepRap.java",
+      "target": "class:src/org/reprap/utilities/StlFile.java:StlFile",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/MachineFactory.java",
+      "target": "class:src/org/reprap/Printer.java:Printer",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/MachineFactory.java",
+      "target": "class:src/org/reprap/RepRapException.java:RepRapException",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/Simulator.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/Simulator.java",
+      "target": "class:src/org/reprap/devices/NullExtruder.java:NullExtruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/Simulator.java",
+      "target": "class:src/org/reprap/geometry/LayerRules.java:LayerRules",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/Simulator.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/machines/VelocityProfile.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/pcb/GerberGCode.java",
+      "target": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/pcb/GerberGCode.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/pcb/GerberGCode.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/pcb/PCB.java",
+      "target": "class:src/org/reprap/Extruder.java:Extruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/pcb/PCB.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/pcb/PCB.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/pcb/PCB.java",
+      "target": "class:src/org/reprap/utilities/RrGraphics.java:RrGraphics",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/pcb/PCB.java",
+      "target": "class:src/org/reprap/utilities/Debug.java:Debug",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/pcb/PCB.java",
+      "target": "class:src/org/reprap/comms/GCode.java:GCode",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/pcb/PCB.java",
+      "target": "class:src/org/reprap/devices/GCodeExtruder.java:GCodeExtruder",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/pcb/PCB.java",
+      "target": "class:src/org/reprap/machines/Simulator.java:Simulator",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/Debug.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RFO.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RFO.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:AllSTLsToBuild",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RFO.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/CSGReader.java:CSGReader",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RFO.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/STLObject.java:STLObject",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RrGraphics.java",
+      "target": "class:src/org/reprap/geometry/polygons/BooleanGrid.java:BooleanGrid",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RrGraphics.java",
+      "target": "class:src/org/reprap/geometry/polygons/Point2D.java:Point2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RrGraphics.java",
+      "target": "class:src/org/reprap/geometry/polygons/Rectangle.java:Rectangle",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RrGraphics.java",
+      "target": "class:src/org/reprap/geometry/polygons/HalfPlane.java:HalfPlane",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RrGraphics.java",
+      "target": "class:src/org/reprap/geometry/polygons/Interval.java:Interval",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RrGraphics.java",
+      "target": "class:src/org/reprap/geometry/polygons/Polygon.java:Polygon",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RrGraphics.java",
+      "target": "class:src/org/reprap/geometry/polygons/PolygonList.java:PolygonList",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RrGraphics.java",
+      "target": "class:src/org/reprap/gui/StatusMessage.java:StatusMessage",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/RrGraphics.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/StlFile.java",
+      "target": "class:src/org/reprap/Attributes.java:Attributes",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/StlFile.java",
+      "target": "class:src/org/reprap/Preferences.java:Preferences",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/StlFile.java",
+      "target": "class:src/org/reprap/geometry/polygons/CSG2D.java:CSG2D",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/StlFile.java",
+      "target": "class:src/org/reprap/geometry/polygons/PolygonList.java:PolygonList",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/StlFile.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:AllSTLsToBuild",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/org/reprap/utilities/StlFile.java",
+      "target": "class:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java:LineSegment",
+      "type": "imports",
+      "weight": 0.7
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:core",
+      "name": "Core Application",
+      "description": "Main entry point, preferences, and core printer control logic",
+      "nodeIds": [
+        "file:src/org/reprap/Attributes.java",
+        "file:src/org/reprap/CartesianPrinter.java",
+        "file:src/org/reprap/Extruder.java",
+        "file:src/org/reprap/Gfx3D.java",
+        "file:src/org/reprap/Main.java",
+        "file:src/org/reprap/PolarPrinter.java",
+        "file:src/org/reprap/Preferences.java",
+        "file:src/org/reprap/Printer.java",
+        "file:src/org/reprap/RepRapException.java"
+      ]
+    },
+    {
+      "id": "layer:geometry",
+      "name": "Geometry & Slicing Engine",
+      "description": "2D/3D geometry operations, polygon manipulation, CSG, and slicer algorithms",
+      "nodeIds": [
+        "file:src/org/reprap/geometry/LayerProducer.java",
+        "file:src/org/reprap/geometry/LayerRules.java",
+        "file:src/org/reprap/geometry/Producer.java",
+        "file:src/org/reprap/geometry/polygons/BooleanGrid.java",
+        "file:src/org/reprap/geometry/polygons/BooleanGridList.java",
+        "file:src/org/reprap/geometry/polygons/CSG2D.java",
+        "file:src/org/reprap/geometry/polygons/Circle.java",
+        "file:src/org/reprap/geometry/polygons/HalfPlane.java",
+        "file:src/org/reprap/geometry/polygons/Interval.java",
+        "file:src/org/reprap/geometry/polygons/Line.java",
+        "file:src/org/reprap/geometry/polygons/ParallelException.java",
+        "file:src/org/reprap/geometry/polygons/Point2D.java",
+        "file:src/org/reprap/geometry/polygons/Polygon.java",
+        "file:src/org/reprap/geometry/polygons/PolygonList.java",
+        "file:src/org/reprap/geometry/polygons/Rectangle.java",
+        "file:src/org/reprap/geometry/polyhedra/AllSTLsToBuild.java",
+        "file:src/org/reprap/geometry/polyhedra/Box.java",
+        "file:src/org/reprap/geometry/polyhedra/CSG3D.java",
+        "file:src/org/reprap/geometry/polyhedra/CSGReader.java",
+        "file:src/org/reprap/geometry/polyhedra/HalfSpace.java",
+        "file:src/org/reprap/geometry/polyhedra/Point3D.java",
+        "file:src/org/reprap/geometry/polyhedra/Primitives.java",
+        "file:src/org/reprap/geometry/polyhedra/STLObject.java"
+      ]
+    },
+    {
+      "id": "layer:gui",
+      "name": "User Interface (GUI)",
+      "description": "Swing-based GUI components, panels, and console frames for user interaction and 3D visualization",
+      "nodeIds": [
+        "file:src/org/reprap/gui/ContinuationMesage.java",
+        "file:src/org/reprap/gui/MouseObject.java",
+        "file:src/org/reprap/gui/Panel3D.java",
+        "file:src/org/reprap/gui/PreferencesValue.java",
+        "file:src/org/reprap/gui/RepRapBuild.java",
+        "file:src/org/reprap/gui/RepRapPreferences.java",
+        "file:src/org/reprap/gui/StatusMessage.java",
+        "file:src/org/reprap/gui/Utility.java",
+        "file:src/org/reprap/gui/botConsole/BotConsoleFrame.java",
+        "file:src/org/reprap/gui/botConsole/GenericExtruderTabPanel.java",
+        "file:src/org/reprap/gui/botConsole/PrintTabFrame.java",
+        "file:src/org/reprap/gui/botConsole/StepperPositionJPanel.java",
+        "file:src/org/reprap/gui/botConsole/XYZTabPanel.java"
+      ]
+    },
+    {
+      "id": "layer:machines",
+      "name": "Machine Abstraction Layer",
+      "description": "Hardware abstraction layer for different 3D printer types, simulators, and communication protocols",
+      "nodeIds": [
+        "file:src/org/reprap/machines/GCodeRepRap.java",
+        "file:src/org/reprap/machines/GenericRepRap.java",
+        "file:src/org/reprap/machines/MachineFactory.java",
+        "file:src/org/reprap/machines/Simulator.java",
+        "file:src/org/reprap/machines/VelocityProfile.java"
+      ]
+    },
+    {
+      "id": "layer:devices",
+      "name": "Extruder & Device Control",
+      "description": "Hardware device abstractions, extruder implementations, and state management",
+      "nodeIds": [
+        "file:src/org/reprap/devices/ExtruderState.java",
+        "file:src/org/reprap/devices/GCodeExtruder.java",
+        "file:src/org/reprap/devices/GenericExtruder.java",
+        "file:src/org/reprap/devices/NullExtruder.java"
+      ]
+    },
+    {
+      "id": "layer:utilities",
+      "name": "Utilities & Helpers",
+      "description": "File parsers, debug utilities, code generation, and helper functions",
+      "nodeIds": [
+        "file:src/org/reprap/utilities/CodeGenerator.java",
+        "file:src/org/reprap/utilities/Debug.java",
+        "file:src/org/reprap/utilities/ExtensionFileFilter.java",
+        "file:src/org/reprap/utilities/FilterGenerator.java",
+        "file:src/org/reprap/utilities/RFO.java",
+        "file:src/org/reprap/utilities/RepRapUtils.java",
+        "file:src/org/reprap/utilities/RrDeleteOnExit.java",
+        "file:src/org/reprap/utilities/RrGraphics.java",
+        "file:src/org/reprap/utilities/StlFile.java",
+        "file:src/org/reprap/utilities/StlFileParser.java",
+        "file:src/org/reprap/utilities/SvgFileParser.java",
+        "file:src/org/reprap/utilities/Timer.java"
+      ]
+    },
+    {
+      "id": "layer:pcb",
+      "name": "PCB Processing",
+      "description": "PCB-related utilities and Gerber GCode generation",
+      "nodeIds": [
+        "file:src/org/reprap/pcb/GerberGCode.java",
+        "file:src/org/reprap/pcb/PCB.java"
+      ]
+    },
+    {
+      "id": "layer:comms",
+      "name": "Communications",
+      "description": "Inter-process and machine communication protocols",
+      "nodeIds": [
+        "file:src/org/reprap/comms/CSGOp.java",
+        "file:src/org/reprap/comms/GCode.java"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Project Overview",
+      "description": "Start with the build configuration to understand the Slicer project purpose and Java environment.",
+      "nodeIds": [
+        "file:build.xml"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Main Entry Point",
+      "description": "Main.java is the Swing application entry point, initializing the GUI and printer controller.",
+      "nodeIds": [
+        "file:src/org/reprap/Main.java"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Core Printer Interface",
+      "description": "Printer.java defines the contract between the application and physical printer hardware.",
+      "nodeIds": [
+        "file:src/org/reprap/Printer.java"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Geometry Engine",
+      "description": "The geometry package provides 2D/3D operations, CSG, and the slicing algorithm.",
+      "nodeIds": [
+        "file:src/org/reprap/geometry/Producer.java",
+        "file:src/org/reprap/geometry/polygons/Polygon.java",
+        "file:src/org/reprap/geometry/polyhedra/CSG3D.java"
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Machine Configurations",
+      "description": "Machine abstractions for different 3D printer types and simulators.",
+      "nodeIds": [
+        "file:src/org/reprap/machines/GenericRepRap.java",
+        "file:src/org/reprap/machines/MachineFactory.java"
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Extruder & Devices",
+      "description": "Hardware device abstractions and extruder implementations.",
+      "nodeIds": [
+        "file:src/org/reprap/devices/GenericExtruder.java",
+        "file:src/org/reprap/Extruder.java"
+      ]
+    },
+    {
+      "order": 7,
+      "title": "Utilities & Parsers",
+      "description": "File parsers, debug utilities, code generation, and helper functions.",
+      "nodeIds": [
+        "file:src/org/reprap/utilities/StlFile.java",
+        "file:src/org/reprap/utilities/CodeGenerator.java",
+        "file:src/org/reprap/utilities/Debug.java"
+      ]
+    },
+    {
+      "order": 8,
+      "title": "Communications & PCB",
+      "description": "Communication protocols and PCB processing utilities.",
+      "nodeIds": [
+        "file:src/org/reprap/comms/GCode.java",
+        "file:src/org/reprap/pcb/PCB.java"
+      ]
+    }
+  ]
+}

@@ -137,91 +137,91 @@ import org.reprap.utilities.RrGraphics;
  *
  */
 class MaterialRadioButtons extends JPanel {
-	private static final long serialVersionUID = 1L;
-	private static Attributes att;
-	private static JDialog dialog;
-	private static JTextField copies;
-	private static RepRapBuild rrb;
-	private static int stlIndex; 
-	
-	private MaterialRadioButtons(double volume)
-	{
-            super(new BorderLayout());
-            JPanel radioPanel;
-            ButtonGroup bGroup = new ButtonGroup();
-            String[] names;
-            radioPanel = new JPanel(new GridLayout(0, 1));
-            radioPanel.setSize(300,200);
+    private static final long serialVersionUID = 1L;
+    private static Attributes att;
+    private static JDialog dialog;
+    private static JTextField copies;
+    private static RepRapBuild rrb;
+    private static int stlIndex; 
 
-            JLabel jLabel0 = new JLabel();
-	    radioPanel.add(jLabel0);
-	    jLabel0.setText("Volume of object: " + Math.round(volume) + " mm^3");
-            jLabel0.setHorizontalAlignment(SwingConstants.CENTER);
-		
-	    JLabel jLabel2 = new JLabel();
-	    radioPanel.add(jLabel2);
-	    jLabel2.setText(" Number of copies of the object just loaded to print: ");
-            jLabel2.setHorizontalAlignment(SwingConstants.CENTER);
-            copies = new JTextField("1");
-	    copies.setSize(20, 10);
-            copies.setHorizontalAlignment(SwingConstants.CENTER);
-            radioPanel.add(copies);
+    private MaterialRadioButtons(double volume)
+    {
+        super(new BorderLayout());
+        JPanel radioPanel;
+        ButtonGroup bGroup = new ButtonGroup();
+        String[] names;
+        radioPanel = new JPanel(new GridLayout(0, 1));
+        radioPanel.setSize(300,200);
 
-            JLabel jLabel1 = new JLabel();
-            radioPanel.add(jLabel1);
-            jLabel1.setText(" Select the material for the object(s): ");
-            jLabel1.setHorizontalAlignment(SwingConstants.CENTER);
+        JLabel jLabel0 = new JLabel();
+        radioPanel.add(jLabel0);
+        jLabel0.setText("Volume of object: " + Math.round(volume) + " mm^3");
+        jLabel0.setHorizontalAlignment(SwingConstants.CENTER);
 
-            try
+        JLabel jLabel2 = new JLabel();
+        radioPanel.add(jLabel2);
+        jLabel2.setText(" Number of copies of the object just loaded to print: ");
+        jLabel2.setHorizontalAlignment(SwingConstants.CENTER);
+        copies = new JTextField("1");
+        copies.setSize(20, 10);
+        copies.setHorizontalAlignment(SwingConstants.CENTER);
+        radioPanel.add(copies);
+
+        JLabel jLabel1 = new JLabel();
+        radioPanel.add(jLabel1);
+        jLabel1.setText(" Select the material for the object(s): ");
+        jLabel1.setHorizontalAlignment(SwingConstants.CENTER);
+
+        try
+        {
+            names = Preferences.allMaterials();
+            String matname = att.getMaterial();
+            if(matname == null)
+                    matname = "";
+            int matnumber = -1;
+            for(int i = 0; i < names.length; i++)
             {
-                    names = Preferences.allMaterials();
-                    String matname = att.getMaterial();
-                    if(matname == null)
-                            matname = "";
-                    int matnumber = -1;
-                    for(int i = 0; i < names.length; i++)
-                    {
-                        if(matname.contentEquals(names[i]))
-                            matnumber = i;
-                        JRadioButton b = new JRadioButton(names[i]);
-                        b.setActionCommand(names[i]);
-                        b.addActionListener((ActionEvent e) -> {
-                            att.setMaterial(e.getActionCommand());
-                        });
-                        if(i == matnumber)
-                            b.setSelected(true);
-                        bGroup.add(b);
-                        radioPanel.add(b);
-                    }
-                    if(matnumber < 0)
-                    {
-                            att.setMaterial(names[0]);
-                            JRadioButton b = (JRadioButton)bGroup.getElements().nextElement();
-                            b.setSelected(true);
-                    } else
-                            copies.setEnabled(false);  // If it's already loaded, don't make multiple copies (FUTURE: why not...?)
+                if(matname.contentEquals(names[i]))
+                    matnumber = i;
+                JRadioButton b = new JRadioButton(names[i]);
+                b.setActionCommand(names[i]);
+                b.addActionListener((ActionEvent e) -> {
+                    att.setMaterial(e.getActionCommand());
+                });
+                if(i == matnumber)
+                    b.setSelected(true);
+                bGroup.add(b);
+                radioPanel.add(b);
+            }
+            if(matnumber < 0)
+            {
+                    att.setMaterial(names[0]);
+                    JRadioButton b = (JRadioButton)bGroup.getElements().nextElement();
+                    b.setSelected(true);
+            } else
+                    copies.setEnabled(false);  // If it's already loaded, don't make multiple copies (FUTURE: why not...?)
 
-                    JButton okButton = new JButton();
-                    radioPanel.add(okButton);
-                    okButton.setText("OK");
-                    okButton.addActionListener((ActionEvent evt) -> {
-                        OKHandler();
-                    });
+            JButton okButton = new JButton();
+            radioPanel.add(okButton);
+            okButton.setText("OK");
+            okButton.addActionListener((ActionEvent evt) -> {
+                OKHandler();
+            });
 
-                    add(radioPanel, BorderLayout.LINE_START);
-                    setBorder(BorderFactory.createEmptyBorder(20,20,20,20));	
-            } catch (IOException ex) {
-                    Debug.e(ex.toString());
-            }	
-	}
-	
-	public static void OKHandler()
-	{
-		int number = Integer.parseInt(copies.getText().trim()) - 1;
-		STLObject stl = rrb.getSTLs().get(stlIndex);
-		rrb.moreCopies(stl, att, number);
-		dialog.dispose();
-	}
+            add(radioPanel, BorderLayout.LINE_START);
+            setBorder(BorderFactory.createEmptyBorder(20,20,20,20));	
+        } catch (IOException ex) {
+            Debug.e(ex.toString());
+        }	
+    }
+
+    public static void OKHandler()
+    {
+        int number = Integer.parseInt(copies.getText().trim()) - 1;
+        STLObject stl = rrb.getSTLs().get(stlIndex);
+        rrb.moreCopies(stl, att, number);
+        dialog.dispose();
+    }
     
     public static void createAndShowGUI(Attributes a, RepRapBuild r, int index, double volume) 
     {
@@ -272,93 +272,93 @@ class MaterialRadioButtons extends JPanel {
  *
  */
 class ScaleXYZ extends JPanel {
-	private static final long serialVersionUID = 1L;
-	private static JDialog dialog;
-	private static JTextField xv, yv, zv;
-	private static double x, y, z;
-	private static boolean called = false;
-	
-	private ScaleXYZ(double xi, double yi, double zi)
-	{
-            super(new BorderLayout());
-            if(!called)
-            {
-                x = xi;
-                y = yi;
-                z = zi;
-                called = true;
-            }
-            JPanel radioPanel;
-            radioPanel = new JPanel(new GridLayout(0, 1));
-            radioPanel.setSize(300,200);
+    private static final long serialVersionUID = 1L;
+    private static JDialog dialog;
+    private static JTextField xv, yv, zv;
+    private static double x, y, z;
+    private static boolean called = false;
 
-            JLabel jLabel0 = new JLabel();
-	    radioPanel.add(jLabel0);
-	    jLabel0.setText("Rescale selected object (NB Meshlab is quicker)");
-            jLabel0.setHorizontalAlignment(SwingConstants.CENTER);
-		
-	    JLabel jLabel2 = new JLabel();
-	    radioPanel.add(jLabel2);
-	    jLabel2.setText(" X ");
-            jLabel2.setHorizontalAlignment(SwingConstants.CENTER);
-            xv = new JTextField("" + x);
-	    xv.setSize(20, 10);
-            xv.setHorizontalAlignment(SwingConstants.CENTER);
-            radioPanel.add(xv);
-		
-	    JLabel jLabel3 = new JLabel();
-	    radioPanel.add(jLabel3);
-	    jLabel3.setText(" Y ");
-            jLabel3.setHorizontalAlignment(SwingConstants.CENTER);
-            yv = new JTextField("" + y);
-	    yv.setSize(20, 10);
-            yv.setHorizontalAlignment(SwingConstants.CENTER);
-            radioPanel.add(yv);
-		
-	    JLabel jLabel4 = new JLabel();
-	    radioPanel.add(jLabel4);
-	    jLabel4.setText(" Z ");
-            jLabel4.setHorizontalAlignment(SwingConstants.CENTER);
-            zv = new JTextField("" + z);
-	    zv.setSize(20, 10);
-            zv.setHorizontalAlignment(SwingConstants.CENTER);
-            radioPanel.add(zv);
+    private ScaleXYZ(double xi, double yi, double zi)
+    {
+        super(new BorderLayout());
+        if(!called)
+        {
+            x = xi;
+            y = yi;
+            z = zi;
+            called = true;
+        }
+        JPanel radioPanel;
+        radioPanel = new JPanel(new GridLayout(0, 1));
+        radioPanel.setSize(300,200);
 
-            JButton okButton = new JButton();
-            radioPanel.add(okButton);
-            okButton.setText("OK");
-            okButton.addActionListener((ActionEvent evt) -> {
-                OKHandler();
-            });
-            JButton cancelButton = new JButton();
-            radioPanel.add(cancelButton);
-            cancelButton.setText("Cancel");
-            cancelButton.addActionListener((ActionEvent evt) -> {
-                cancelHandler();
-            });
+        JLabel jLabel0 = new JLabel();
+        radioPanel.add(jLabel0);
+        jLabel0.setText("Rescale selected object (NB Meshlab is quicker)");
+        jLabel0.setHorizontalAlignment(SwingConstants.CENTER);
 
-            add(radioPanel, BorderLayout.LINE_START);
-            setBorder(BorderFactory.createEmptyBorder(20, 20, 20, 20));
-	}
-	
-	public static double x() { return x; }
-	public static double y() { return y; }
-	public static double z() { return z; }
-	
-	public static void OKHandler()
-	{
-            x = Double.parseDouble(xv.getText().trim());
-            y = Double.parseDouble(yv.getText().trim());
-            z = Double.parseDouble(zv.getText().trim());
-            dialog.dispose();
-	}
-	public static void cancelHandler()
-	{
-            x = 1;
-            y = 1;
-            z = 1;
-            dialog.dispose();
-	}
+        JLabel jLabel2 = new JLabel();
+        radioPanel.add(jLabel2);
+        jLabel2.setText(" X ");
+        jLabel2.setHorizontalAlignment(SwingConstants.CENTER);
+        xv = new JTextField("" + x);
+        xv.setSize(20, 10);
+        xv.setHorizontalAlignment(SwingConstants.CENTER);
+        radioPanel.add(xv);
+
+        JLabel jLabel3 = new JLabel();
+        radioPanel.add(jLabel3);
+        jLabel3.setText(" Y ");
+        jLabel3.setHorizontalAlignment(SwingConstants.CENTER);
+        yv = new JTextField("" + y);
+        yv.setSize(20, 10);
+        yv.setHorizontalAlignment(SwingConstants.CENTER);
+        radioPanel.add(yv);
+
+        JLabel jLabel4 = new JLabel();
+        radioPanel.add(jLabel4);
+        jLabel4.setText(" Z ");
+        jLabel4.setHorizontalAlignment(SwingConstants.CENTER);
+        zv = new JTextField("" + z);
+        zv.setSize(20, 10);
+        zv.setHorizontalAlignment(SwingConstants.CENTER);
+        radioPanel.add(zv);
+
+        JButton okButton = new JButton();
+        radioPanel.add(okButton);
+        okButton.setText("OK");
+        okButton.addActionListener((ActionEvent evt) -> {
+            OKHandler();
+        });
+        JButton cancelButton = new JButton();
+        radioPanel.add(cancelButton);
+        cancelButton.setText("Cancel");
+        cancelButton.addActionListener((ActionEvent evt) -> {
+            cancelHandler();
+        });
+
+        add(radioPanel, BorderLayout.LINE_START);
+        setBorder(BorderFactory.createEmptyBorder(20, 20, 20, 20));
+    }
+
+    public static double x() { return x; }
+    public static double y() { return y; }
+    public static double z() { return z; }
+
+    public static void OKHandler()
+    {
+        x = Double.parseDouble(xv.getText().trim());
+        y = Double.parseDouble(yv.getText().trim());
+        z = Double.parseDouble(zv.getText().trim());
+        dialog.dispose();
+    }
+    public static void cancelHandler()
+    {
+        x = 1;
+        y = 1;
+        z = 1;
+        dialog.dispose();
+    }
     
     public static void createAndShowGUI() 
     {

@@ -72,7 +72,6 @@ public class GenericExtruderTabPanel extends javax.swing.JPanel {
             jPanel3.setEnabled(false);
             jPanel4.setEnabled(false);
             materialLabel.setEnabled(false);
-            motorReverseCheck.setEnabled(false);
             motorSpeedField.setEnabled(false);
             //moveToDumpButton.setEnabled(false);
             //homeXYbutton.setEnabled(false);
@@ -147,7 +146,6 @@ public class GenericExtruderTabPanel extends javax.swing.JPanel {
         jLabel11 = new javax.swing.JLabel();
         extrudeButton = new javax.swing.JToggleButton();
         valveToggleButton = new javax.swing.JToggleButton();
-        motorReverseCheck = new javax.swing.JCheckBox();
         jPanel4 = new javax.swing.JPanel();
         nozzleWipeButton = new javax.swing.JToggleButton();
         homeAllButton = new javax.swing.JToggleButton();
@@ -313,14 +311,6 @@ public class GenericExtruderTabPanel extends javax.swing.JPanel {
             }
         });
 
-        motorReverseCheck.setFont(motorReverseCheck.getFont().deriveFont(motorReverseCheck.getFont().getSize()+1f));
-        motorReverseCheck.setText("Reverse");
-        motorReverseCheck.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                motorReverseCheckActionPerformed(evt);
-            }
-        });
-
         javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
         jPanel3.setLayout(jPanel3Layout);
         jPanel3Layout.setHorizontalGroup(
@@ -336,8 +326,6 @@ public class GenericExtruderTabPanel extends javax.swing.JPanel {
                 .addComponent(valveToggleButton, javax.swing.GroupLayout.PREFERRED_SIZE, 97, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(extrudeButton, javax.swing.GroupLayout.PREFERRED_SIZE, 110, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(motorReverseCheck)
                 .addGap(13, 13, 13))
         );
         jPanel3Layout.setVerticalGroup(
@@ -347,7 +335,6 @@ public class GenericExtruderTabPanel extends javax.swing.JPanel {
                 .addComponent(motorSpeedField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addComponent(jLabel12)
                 .addComponent(extrudeButton, javax.swing.GroupLayout.PREFERRED_SIZE, 29, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addComponent(motorReverseCheck)
                 .addComponent(valveToggleButton, javax.swing.GroupLayout.PREFERRED_SIZE, 29, javax.swing.GroupLayout.PREFERRED_SIZE))
         );
 
@@ -456,11 +443,6 @@ private void coolingCheckActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
         parentBotConsoleFrame.resumePolling();
 }//GEN-LAST:event_coolingCheckActionPerformed
 
-private void motorReverseCheckActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_motorReverseCheckActionPerformed
-        // TODO add your handling code here:
-}//GEN-LAST:event_motorReverseCheckActionPerformed
-
-
 private void heatButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_heatButtonActionPerformed
     	parentBotConsoleFrame.suspendPolling();
     	selectExtruder();
@@ -490,7 +472,7 @@ private void heatButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FI
 
 private void setExtruderSpeed() {
     try {
-            extruder.setExtrusion(extruding?Double.parseDouble(motorSpeedField.getText()):0, motorReverseCheck.isSelected());
+            extruder.setExtrusion(extruding?Double.parseDouble(motorSpeedField.getText()):0, false);
     } catch (Exception ex) {
             JOptionPane.showMessageDialog(null, "Extruder exception: " + ex);
     }
@@ -684,7 +666,6 @@ private void moveToSwapPointAction(java.awt.event.ActionEvent evt) {//GEN-FIRST:
     private javax.swing.JPanel jPanel3;
     private javax.swing.JPanel jPanel4;
     private javax.swing.JLabel materialLabel;
-    private javax.swing.JCheckBox motorReverseCheck;
     private javax.swing.JTextField motorSpeedField;
     private javax.swing.JToggleButton moveToSwapButton;
     private javax.swing.JToggleButton nozzleWipeButton;

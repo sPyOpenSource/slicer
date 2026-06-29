@@ -2,7 +2,6 @@ package org.reprap.utilities;
 
 import java.io.*;
 import java.util.ArrayList;
-//import java.util.List;
 
 /**
  * Gets round the fact that Java DeleteOnExit() doesn't do it in the

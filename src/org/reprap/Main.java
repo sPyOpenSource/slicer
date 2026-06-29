@@ -24,7 +24,6 @@ import javax.swing.JMenuBar;
 import javax.swing.JMenuItem;
 import javax.swing.JOptionPane;
 import javax.swing.JPopupMenu;
-import javax.swing.JSplitPane;
 import javax.swing.KeyStroke;
 import javax.swing.WindowConstants;
 
@@ -47,7 +46,6 @@ import org.reprap.utilities.RrGraphics;
  * Please see https://reprap.org/ for more details.
  *  
  */
-
 public class Main {
     public static Main gui;
     public static RrDeleteOnExit ftd = null;
@@ -69,7 +67,6 @@ public class Main {
     
     private JMenuItem cancelMenuItem;
     private JMenuItem produceProduceB;
-    private JSplitPane panel;
 
     public void setSegmentPause(boolean state) {
         segmentPause.setState(state);
@@ -112,7 +109,7 @@ public class Main {
         // Create menus
         JMenuBar menubar = new JMenuBar();
 
-        JMenu manipMenu = new JMenu("Click here for help");
+        JMenu manipMenu = new JMenu("操作");
         manipMenu.setMnemonic(KeyEvent.VK_M);
         menubar.add(manipMenu);
 
@@ -202,29 +199,12 @@ public class Main {
 
         layerPause = new JCheckBoxMenuItem("Pause before layer");
 
-        // Create the main window area
-        // This is a horizontal box layout that includes
-        // both the builder and preview screens, one of
-        // which may be invisible.
-
         Box builderFrame = new Box(BoxLayout.Y_AXIS);
         builderFrame.add(new JLabel("Arrange items to print on the build bed"));
         builder = new RepRapBuild();
         builderFrame.setMinimumSize(new Dimension(0,0));
-        //builderFrame.add(builder);
-        //RepRapBuild.launch(new String[]{});
 
-        panel = new JSplitPane(JSplitPane.HORIZONTAL_SPLIT); 
-        panel.setPreferredSize(Utility.getDefaultAppSize());
-        panel.setMinimumSize(new Dimension(0, 0));
-        panel.setResizeWeight(0.5);
-        panel.setOneTouchExpandable(true);
-        panel.setContinuousLayout(true);
-        panel.setLeftComponent(builderFrame);
-
-        panel.setDividerLocation(panel.getPreferredSize().width);
-
-        mainFrame.getContentPane().add(panel);
+        mainFrame.add(builderFrame);
 
         mainFrame.setJMenuBar(menubar);
 
@@ -307,7 +287,6 @@ public class Main {
             public void run() {
                 Thread.currentThread().setName("Producer");
                 try {
-
                     if(printer == null)
                         Debug.e("Production attempted with null printer.");
                     producer = new Producer(printer, builder);
@@ -487,8 +466,7 @@ public class Main {
                 Thread.currentThread().setName("RepRap");
                 gui = new Main();
                 gui.createAndShowGUI();
-            }
-            catch (Exception ex) {
+            } catch (Exception ex) {
                 JOptionPane.showMessageDialog(null, "Error in the main GUI: " + ex);
             }
 
@@ -496,7 +474,6 @@ public class Main {
             gui.mainFrame.requestFocus();
             BotConsoleFrame.main(null);
         });
-
     }
 
     public static void setRepRapPresent(boolean a)
