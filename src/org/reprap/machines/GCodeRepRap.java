@@ -917,6 +917,9 @@ public class GCodeRepRap extends GenericRepRap {
 	{
 		super.loadGCodeFileForMaking();
 		String name = gcode.loadGCodeFileForMaking();
+		if (name == null) {
+			return null;
+		}
                 
                 Scene scene = gcode.buildScene();
                 Platform.runLater(() -> {
