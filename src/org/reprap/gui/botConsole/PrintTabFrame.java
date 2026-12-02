@@ -332,7 +332,9 @@ public void printDone()
 	JOptionPane.showOptionDialog(null, "The file has been processed.", "Message",
 			JOptionPane.DEFAULT_OPTION, JOptionPane.QUESTION_MESSAGE,
 			null, options, options[0]);
-	org.reprap.Main.gui.dispose();
+	if(org.reprap.Main.gui != null) {
+		org.reprap.Main.gui.dispose();
+	}
 }
 
 private boolean worthSaving()
@@ -352,7 +354,10 @@ private void pcbButtonActionPerformed(java.awt.event.ActionEvent evt)
 		return;
 	}
 	parentBotConsoleFrame.suspendPolling();
-	File inputGerber = org.reprap.Main.gui.onOpen("PCB Gerber file", new String[] {"top", "bot"}, "");
+	File inputGerber = null;
+        if(org.reprap.Main.gui != null) {
+            inputGerber = org.reprap.Main.gui.onOpen("PCB Gerber file", new String[] {"top", "bot"}, "");
+        }
 	if(inputGerber == null)
 	{
 		JOptionPane.showMessageDialog(null, "No Gerber file was loaded.");
@@ -431,7 +436,9 @@ private void saveSCAD(java.awt.event.ActionEvent evt) {
    	{
 		JOptionPane.showMessageDialog(null, "The loaded file is not an STL or an RFO file.");
 	}
-	org.reprap.Main.gui.saveSCAD(loadedFiles.substring(0, sp));
+	if(org.reprap.Main.gui != null) {
+		org.reprap.Main.gui.saveSCAD(loadedFiles.substring(0, sp));
+	}
 }
 
 private void displayPaths(boolean disp)
@@ -596,7 +603,9 @@ private void displayPathsCheckMouseClicked(java.awt.event.MouseEvent evt) {//GEN
 
         parentBotConsoleFrame.suspendPolling();
         parentBotConsoleFrame.setFractionDone(-1, -1, -1);
-        org.reprap.Main.gui.mouseToWorld();
+        if(org.reprap.Main.gui != null) {
+            org.reprap.Main.gui.mouseToWorld();
+        }
 
         int sp = -1;
         if(loadedFiles != null){
@@ -616,7 +625,9 @@ private void displayPathsCheckMouseClicked(java.awt.event.MouseEvent evt) {//GEN
                 restoreSliceButton();
                 return;
         }
-        org.reprap.Main.gui.onProduceB();
+        if(org.reprap.Main.gui != null) {
+            org.reprap.Main.gui.onProduceB();
+        }
     }//GEN-LAST:event_jButton3ActionPerformed
 
 private void enableSLoad()
