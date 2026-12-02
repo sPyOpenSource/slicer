@@ -78,12 +78,16 @@ public class PrintTabFrame extends JFrame {
 
     	if(layers < 0)
     	{
-    		layers = org.reprap.Main.gui.getLayers();
+    		if(org.reprap.Main.gui != null) {
+    			layers = org.reprap.Main.gui.getLayers();
+    		}
     	}
 
     	if(layer < 0)
     	{
-    		layer = org.reprap.Main.gui.getLayer();
+    		if(org.reprap.Main.gui != null) {
+    			layer = org.reprap.Main.gui.getLayer();
+    		}
     		if(layer >= 0){
         		currentLayerOutOfN.setText("" + layer + "/" + layers);
                 }
@@ -388,7 +392,9 @@ private void layerPause(boolean p)
 }
 
 private void layerPauseCheckActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_layerPauseCheckActionPerformed
-    org.reprap.Main.gui.setLayerPause(layerPauseCheck.isSelected());
+    if(org.reprap.Main.gui != null) {
+        org.reprap.Main.gui.setLayerPause(layerPauseCheck.isSelected());
+    }
 }//GEN-LAST:event_layerPauseCheckActionPerformed
 
 private void selectorRadioButtonMousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_selectorRadioButtonMousePressed
